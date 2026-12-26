@@ -1,6 +1,6 @@
 # Regression Poisoning Threatens More Than Mean Squared Error
 
-Javier Carnerero-Cano, Luis Muñoz-González, and Emil C. Lupu
+[Javier Carnerero-Cano](https://github.com/javiccano), Luis Muñoz-González, and Emil C. Lupu
 
 Regression poisoning can affect individual predictions, uncertainty estimates, and the decisions made using them. We study which of these effects can occur independently in regression with fixed basis functions.
 
