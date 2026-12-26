@@ -8,7 +8,7 @@ Regression poisoning can affect individual predictions, uncertainty estimates, a
 
 Start with [the synthetic basis example](examples/synthetic_selectivity.ipynb) to see how basis functions affect selectivity and the lower bound. The sliders change the polynomial degree and the width of the local basis function while keeping the training and test samples from Figures 2 and 7 fixed.
 
-**[Create a Codespace for the notebook](https://codespaces.new/javiccano/regression-poisoning-beyond-mse-code/tree/main)**. Set **Editor preference** to **JupyterLab** in [Codespaces settings](https://github.com/settings/codespaces) to open the notebook directly. Choose the **2-core** machine. The synthetic notebook opens when JupyterLab starts. Choose **Run All Cells** from the **Run** menu once to activate both sliders.
+**[Create a Codespace for the notebook](https://codespaces.new/javiccano/regression-poisoning-beyond-mse/tree/main)**. Set **Editor preference** to **JupyterLab** in [Codespaces settings](https://github.com/settings/codespaces) to open the notebook directly. Choose the **2-core** machine. The synthetic notebook opens when JupyterLab starts. Choose **Run All Cells** from the **Run** menu once to activate both sliders.
 
 For an existing workspace, choose **Open in > JupyterLab** from [Your codespaces](https://github.com/codespaces). JupyterLab and the notebook dependencies are installed in the Codespace. A free GitHub account with repository access and [included Codespaces usage](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-included-usage) is sufficient. Keep paid Codespaces usage disabled to stay within the free allowance, and stop the workspace when you finish.
 
