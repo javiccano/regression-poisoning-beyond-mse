@@ -4,18 +4,26 @@ Javier Carnerero-Cano, Luis Muñoz-González, and Emil C. Lupu
 
 Regression poisoning can affect individual predictions, uncertainty estimates, and the decisions made using them. We study which of these effects can occur independently in regression with fixed basis functions.
 
+**[Create a Codespace for the notebook](https://codespaces.new/javiccano/regression-poisoning-beyond-mse/tree/main)**
+
 ## Explore the results
 
 Start with [the synthetic basis example](examples/synthetic_selectivity.ipynb) to see how basis functions affect selectivity and the lower bound. The sliders change the polynomial degree and the width of the local basis function while keeping the training and test samples from Figures 2 and 7 fixed.
-
-**[Create a Codespace for the notebook](https://codespaces.new/javiccano/regression-poisoning-beyond-mse/tree/main)**. Set **Editor preference** to **JupyterLab** in [Codespaces settings](https://github.com/settings/codespaces) to open the notebook directly. Choose the **2-core** machine. The synthetic notebook opens when JupyterLab starts. Choose **Run All Cells** from the **Run** menu once to activate both sliders.
-
-For an existing workspace, choose **Open in > JupyterLab** from [Your codespaces](https://github.com/codespaces). JupyterLab and the notebook dependencies are installed in the Codespace. A free GitHub account with repository access and [included Codespaces usage](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-included-usage) is sufficient. Keep paid Codespaces usage disabled to stay within the free allowance, and stop the workspace when you finish.
 
 The [results notebook](examples/explore_results.ipynb) uses saved runs on six datasets. You can view both notebooks on GitHub or run them in Codespaces or locally.
 
 - **Prediction intervals and abstention.** Compare clean and poisoned test mean squared error (MSE) with changes in interval widths and in how often the system withholds predictions. See what changes when the interval scale is estimated from trusted tuning samples.
 - **Target and non-target predictions.** Compare one-point and five-point injections on the same splits. The lower bound shows how small the non-target change can be for a given target change.
+
+### Run in Codespaces
+
+1. Set **Editor preference** to **JupyterLab** in [Codespaces settings](https://github.com/settings/codespaces).
+2. Use the launch link above and create a **2-core** Codespace. JupyterLab opens the synthetic notebook.
+3. Choose **Run All Cells** from the **Run** menu once. Both sliders then update the plots and lower bound.
+
+To reopen a workspace, choose **Open in** and then **JupyterLab** from [Your codespaces](https://github.com/codespaces).
+
+JupyterLab and the notebook dependencies are installed in the Codespace. A free GitHub account with repository access and remaining [included Codespaces usage](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-included-usage) is sufficient. Keep paid Codespaces usage disabled to avoid charges, and stop the workspace when you finish.
 
 ## Set up the Python environment
 
@@ -44,9 +52,7 @@ With the Python environment active, run the full experiment suite.
 python reproduce.py
 ```
 
-The six datasets are included, and the scripts run offline on a CPU after installation. Each run creates a directory under `reproduced/` with plots, tables, per-run results, and `verification.json`.
-
-The verification compares 44 CSV and JSON files against the saved runs. Counts and categorical outcomes must match exactly. Numerical comparisons use relative and absolute tolerances of `1e-10` and `1e-12`. The sensitivity check independently refits the models and checks the intervals and abstention decisions.
+The six datasets are included, and the scripts run offline on a CPU after installation. Each run writes plots, tables, and per-run results under `reproduced/`. The `verification.json` in the run directory records the checks against the saved runs.
 
 ## Code and datasets
 
