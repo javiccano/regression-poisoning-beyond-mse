@@ -79,3 +79,7 @@ These paths are relative to the generated run directory. The paper's LaTeX adds 
 | Section V.B, squared training residuals | `original/output/results/assumption_violation_rows.csv` and `assumption_violation_summary.json` |
 | Tables IV–VI, one versus five poisoning points, trusted-data control and inferred noise variance | `revision/revision_results_tables.tex` and `revision/experiments/results/` |
 | Tables VII–VIII, sensitivity to poisoning rate and target location | `revision/interval_sensitivity_tables.tex` and `revision/experiments/results/interval_sensitivity.csv` |
+
+## Funding
+
+Luis Muñoz-González's work is supported by the Spanish Ministry of Science and Innovation under the ATRAE Program (ATR2024-154987).
