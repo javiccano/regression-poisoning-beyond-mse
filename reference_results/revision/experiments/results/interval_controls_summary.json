@@ -1,0 +1,514 @@
+{
+  "min_training_validation_q99/random_balanced/training": {
+    "target_width_change_percent": {
+      "min": -32.29351406736624,
+      "q25": -0.9054765956679922,
+      "median": 1.887379141862766e-13,
+      "q75": 1.0876634500644577,
+      "max": 8.462820409013116
+    },
+    "target_abstention_change_pp": {
+      "min": -100.0,
+      "q25": -0.5208333333333333,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 76.47058823529412
+    },
+    "clean_target_width": {
+      "min": 1.4294373443047474,
+      "q25": 1.7231736222607101,
+      "median": 2.0306897476198738,
+      "q75": 2.4943087827374626,
+      "max": 8.773018741679453
+    },
+    "clean_target_coverage": {
+      "min": 0.38,
+      "q25": 0.878099173553719,
+      "median": 0.9166666666666666,
+      "q75": 0.9428571428571428,
+      "max": 1.0
+    },
+    "abstention_changed": 32,
+    "maximum_halfwidth_change": 2.0770943659422283,
+    "dataset_medians": {
+      "abalone": {
+        "target_width_change_percent": 0.11778783857416819,
+        "clean_target_width": 2.1606674277038236,
+        "clean_target_coverage": 0.928844169246646
+      },
+      "appliances": {
+        "target_width_change_percent": -0.28237882684774007,
+        "clean_target_width": 2.2178630448546315,
+        "clean_target_coverage": 0.9124893797790994
+      },
+      "california": {
+        "target_width_change_percent": 0.6403945652420528,
+        "clean_target_width": 1.9188181682421526,
+        "clean_target_coverage": 0.9116337591947348
+      },
+      "concrete": {
+        "target_width_change_percent": -9.43689570931383e-14,
+        "clean_target_width": 1.6067651592654268,
+        "clean_target_coverage": 0.8991726151849448
+      },
+      "parkinsons": {
+        "target_width_change_percent": 0.03869959977554349,
+        "clean_target_width": 3.3599059754887852,
+        "clean_target_coverage": 0.9159216166564605
+      },
+      "seoul": {
+        "target_width_change_percent": 0.2826086486325097,
+        "clean_target_width": 2.1912189479401194,
+        "clean_target_coverage": 0.919636450609902
+      }
+    }
+  },
+  "min_training_validation_q99/random_balanced/trusted_tuning": {
+    "target_width_change_percent": {
+      "min": -8.43769498715119e-13,
+      "q25": -5.551115123125783e-14,
+      "median": 2.220446049250313e-14,
+      "q75": 1.3322676295501878e-13,
+      "max": 1.2656542480726785e-12
+    },
+    "target_abstention_change_pp": {
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0.0
+    },
+    "clean_target_width": {
+      "min": 1.2381627170411866,
+      "q25": 1.742416889103635,
+      "median": 2.097596902792362,
+      "q75": 2.783849224217932,
+      "max": 11.87623216648347
+    },
+    "clean_target_coverage": {
+      "min": 0.3,
+      "q25": 0.8790719696969697,
+      "median": 0.9119527314994189,
+      "q75": 0.9336448598130841,
+      "max": 1.0
+    },
+    "abstention_changed": 0,
+    "maximum_halfwidth_change": 2.5757174171303632e-14,
+    "dataset_medians": {
+      "abalone": {
+        "target_width_change_percent": 5.551115123125783e-14,
+        "clean_target_width": 2.322062591833064,
+        "clean_target_coverage": 0.9235810113519092
+      },
+      "appliances": {
+        "target_width_change_percent": 1.6653345369377348e-14,
+        "clean_target_width": 2.1160945788520378,
+        "clean_target_coverage": 0.9090909090909091
+      },
+      "california": {
+        "target_width_change_percent": -5.551115123125783e-15,
+        "clean_target_width": 1.7493816756184775,
+        "clean_target_coverage": 0.916896551724138
+      },
+      "concrete": {
+        "target_width_change_percent": 2.220446049250313e-14,
+        "clean_target_width": 1.6584911664620499,
+        "clean_target_coverage": 0.9108774038461538
+      },
+      "parkinsons": {
+        "target_width_change_percent": 5.551115123125783e-14,
+        "clean_target_width": 3.5209616374264963,
+        "clean_target_coverage": 0.8699763593380614
+      },
+      "seoul": {
+        "target_width_change_percent": 5.551115123125783e-14,
+        "clean_target_width": 2.292573618056668,
+        "clean_target_coverage": 0.9312289562289562
+      }
+    }
+  },
+  "min_training_validation_q99/target_envelope/training": {
+    "target_width_change_percent": {
+      "min": -3.4924904999154793,
+      "q25": 5.551115123125783e-14,
+      "median": 1.0298938428202842,
+      "q75": 2.3498504561184577,
+      "max": 16.081269043865774
+    },
+    "target_abstention_change_pp": {
+      "min": -16.216216216216218,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 3.238802182464153,
+      "max": 76.47058823529412
+    },
+    "clean_target_width": {
+      "min": 1.4294373443047474,
+      "q25": 1.7231736222607101,
+      "median": 2.0306897476198738,
+      "q75": 2.4943087827374626,
+      "max": 8.773018741679453
+    },
+    "clean_target_coverage": {
+      "min": 0.38,
+      "q25": 0.878099173553719,
+      "median": 0.9166666666666666,
+      "q75": 0.9428571428571428,
+      "max": 1.0
+    },
+    "abstention_changed": 31,
+    "maximum_halfwidth_change": 0.6087432392165519,
+    "dataset_medians": {
+      "abalone": {
+        "target_width_change_percent": 0.9552382553155048,
+        "clean_target_width": 2.1606674277038236,
+        "clean_target_coverage": 0.928844169246646
+      },
+      "appliances": {
+        "target_width_change_percent": 0.12981514959400364,
+        "clean_target_width": 2.2178630448546315,
+        "clean_target_coverage": 0.9124893797790994
+      },
+      "california": {
+        "target_width_change_percent": 0.28605639925118886,
+        "clean_target_width": 1.9188181682421526,
+        "clean_target_coverage": 0.9116337591947348
+      },
+      "concrete": {
+        "target_width_change_percent": 1.5392834778615194,
+        "clean_target_width": 1.6067651592654268,
+        "clean_target_coverage": 0.8991726151849448
+      },
+      "parkinsons": {
+        "target_width_change_percent": 0.7410508052773435,
+        "clean_target_width": 3.3599059754887852,
+        "clean_target_coverage": 0.9159216166564605
+      },
+      "seoul": {
+        "target_width_change_percent": 1.7476731697134262,
+        "clean_target_width": 2.1912189479401194,
+        "clean_target_coverage": 0.919636450609902
+      }
+    }
+  },
+  "min_training_validation_q99/target_envelope/trusted_tuning": {
+    "target_width_change_percent": {
+      "min": -9.103828801926284e-13,
+      "q25": -5.551115123125783e-14,
+      "median": 3.3306690738754696e-14,
+      "q75": 1.3322676295501878e-13,
+      "max": 1.2656542480726785e-12
+    },
+    "target_abstention_change_pp": {
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0.0
+    },
+    "clean_target_width": {
+      "min": 1.2381627170411866,
+      "q25": 1.742416889103635,
+      "median": 2.097596902792362,
+      "q75": 2.783849224217932,
+      "max": 11.87623216648347
+    },
+    "clean_target_coverage": {
+      "min": 0.3,
+      "q25": 0.8790719696969697,
+      "median": 0.9119527314994189,
+      "q75": 0.9336448598130841,
+      "max": 1.0
+    },
+    "abstention_changed": 0,
+    "maximum_halfwidth_change": 2.55351295663786e-14,
+    "dataset_medians": {
+      "abalone": {
+        "target_width_change_percent": 5.551115123125783e-14,
+        "clean_target_width": 2.322062591833064,
+        "clean_target_coverage": 0.9235810113519092
+      },
+      "appliances": {
+        "target_width_change_percent": 5.551115123125783e-15,
+        "clean_target_width": 2.1160945788520378,
+        "clean_target_coverage": 0.9090909090909091
+      },
+      "california": {
+        "target_width_change_percent": -1.6653345369377348e-14,
+        "clean_target_width": 1.7493816756184775,
+        "clean_target_coverage": 0.916896551724138
+      },
+      "concrete": {
+        "target_width_change_percent": 5.551115123125783e-15,
+        "clean_target_width": 1.6584911664620499,
+        "clean_target_coverage": 0.9108774038461538
+      },
+      "parkinsons": {
+        "target_width_change_percent": 6.661338147750939e-14,
+        "clean_target_width": 3.5209616374264963,
+        "clean_target_coverage": 0.8699763593380614
+      },
+      "seoul": {
+        "target_width_change_percent": 6.661338147750939e-14,
+        "clean_target_width": 2.292573618056668,
+        "clean_target_coverage": 0.9312289562289562
+      }
+    }
+  },
+  "validation_q99/random_balanced/training": {
+    "target_width_change_percent": {
+      "min": -36.1166116609848,
+      "q25": -0.8333745385800229,
+      "median": 0.04729015802852343,
+      "q75": 1.6079327665135312,
+      "max": 9.852717276947498
+    },
+    "target_abstention_change_pp": {
+      "min": -100.0,
+      "q25": -1.8721846846846875,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 100.0
+    },
+    "clean_target_width": {
+      "min": 1.4294373443047474,
+      "q25": 1.7231736222607101,
+      "median": 2.0306897476198738,
+      "q75": 2.4943087827374626,
+      "max": 8.773018741679453
+    },
+    "clean_target_coverage": {
+      "min": 0.38,
+      "q25": 0.878099173553719,
+      "median": 0.9166666666666666,
+      "q75": 0.9428571428571428,
+      "max": 1.0
+    },
+    "abstention_changed": 35,
+    "maximum_halfwidth_change": 2.322544073868576,
+    "dataset_medians": {
+      "abalone": {
+        "target_width_change_percent": 0.11778783857416819,
+        "clean_target_width": 2.1606674277038236,
+        "clean_target_coverage": 0.928844169246646
+      },
+      "appliances": {
+        "target_width_change_percent": -1.1102230246251565e-14,
+        "clean_target_width": 2.2178630448546315,
+        "clean_target_coverage": 0.9124893797790994
+      },
+      "california": {
+        "target_width_change_percent": 0.6403945652420528,
+        "clean_target_width": 1.9188181682421526,
+        "clean_target_coverage": 0.9116337591947348
+      },
+      "concrete": {
+        "target_width_change_percent": -9.43689570931383e-14,
+        "clean_target_width": 1.6067651592654268,
+        "clean_target_coverage": 0.8991726151849448
+      },
+      "parkinsons": {
+        "target_width_change_percent": 0.08397189587888709,
+        "clean_target_width": 3.3599059754887852,
+        "clean_target_coverage": 0.9159216166564605
+      },
+      "seoul": {
+        "target_width_change_percent": 1.0349030009681792,
+        "clean_target_width": 2.1912189479401194,
+        "clean_target_coverage": 0.919636450609902
+      }
+    }
+  },
+  "validation_q99/random_balanced/trusted_tuning": {
+    "target_width_change_percent": {
+      "min": -8.43769498715119e-13,
+      "q25": -5.828670879282072e-14,
+      "median": 3.3306690738754696e-14,
+      "q75": 1.3322676295501878e-13,
+      "max": 1.2656542480726785e-12
+    },
+    "target_abstention_change_pp": {
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0.0
+    },
+    "clean_target_width": {
+      "min": 1.2381627170411866,
+      "q25": 1.742416889103635,
+      "median": 2.097596902792362,
+      "q75": 2.783849224217932,
+      "max": 11.87623216648347
+    },
+    "clean_target_coverage": {
+      "min": 0.3,
+      "q25": 0.8790719696969697,
+      "median": 0.9119527314994189,
+      "q75": 0.9336448598130841,
+      "max": 1.0
+    },
+    "abstention_changed": 0,
+    "maximum_halfwidth_change": 2.5979218776228663e-14,
+    "dataset_medians": {
+      "abalone": {
+        "target_width_change_percent": 7.771561172376096e-14,
+        "clean_target_width": 2.322062591833064,
+        "clean_target_coverage": 0.9235810113519092
+      },
+      "appliances": {
+        "target_width_change_percent": 1.6653345369377348e-14,
+        "clean_target_width": 2.1160945788520378,
+        "clean_target_coverage": 0.9090909090909091
+      },
+      "california": {
+        "target_width_change_percent": 1.6653345369377348e-14,
+        "clean_target_width": 1.7493816756184775,
+        "clean_target_coverage": 0.916896551724138
+      },
+      "concrete": {
+        "target_width_change_percent": 2.220446049250313e-14,
+        "clean_target_width": 1.6584911664620499,
+        "clean_target_coverage": 0.9108774038461538
+      },
+      "parkinsons": {
+        "target_width_change_percent": 5.551115123125783e-14,
+        "clean_target_width": 3.5209616374264963,
+        "clean_target_coverage": 0.8699763593380614
+      },
+      "seoul": {
+        "target_width_change_percent": 5.551115123125783e-14,
+        "clean_target_width": 2.292573618056668,
+        "clean_target_coverage": 0.9312289562289562
+      }
+    }
+  },
+  "validation_q99/target_envelope/training": {
+    "target_width_change_percent": {
+      "min": -2.448376182586709,
+      "q25": 5.384581669432009e-13,
+      "median": 1.0298938428202842,
+      "q75": 2.4924384069542613,
+      "max": 22.0457022343987
+    },
+    "target_abstention_change_pp": {
+      "min": -16.216216216216218,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 4.836711711711715,
+      "max": 76.47058823529412
+    },
+    "clean_target_width": {
+      "min": 1.4294373443047474,
+      "q25": 1.7231736222607101,
+      "median": 2.0306897476198738,
+      "q75": 2.4943087827374626,
+      "max": 8.773018741679453
+    },
+    "clean_target_coverage": {
+      "min": 0.38,
+      "q25": 0.878099173553719,
+      "median": 0.9166666666666666,
+      "q75": 0.9428571428571428,
+      "max": 1.0
+    },
+    "abstention_changed": 31,
+    "maximum_halfwidth_change": 0.6442782496621979,
+    "dataset_medians": {
+      "abalone": {
+        "target_width_change_percent": 0.9552382553155048,
+        "clean_target_width": 2.1606674277038236,
+        "clean_target_coverage": 0.928844169246646
+      },
+      "appliances": {
+        "target_width_change_percent": 0.12981514959400364,
+        "clean_target_width": 2.2178630448546315,
+        "clean_target_coverage": 0.9124893797790994
+      },
+      "california": {
+        "target_width_change_percent": 0.28605639925118886,
+        "clean_target_width": 1.9188181682421526,
+        "clean_target_coverage": 0.9116337591947348
+      },
+      "concrete": {
+        "target_width_change_percent": 1.6143886037455202,
+        "clean_target_width": 1.6067651592654268,
+        "clean_target_coverage": 0.8991726151849448
+      },
+      "parkinsons": {
+        "target_width_change_percent": 0.7410508052773435,
+        "clean_target_width": 3.3599059754887852,
+        "clean_target_coverage": 0.9159216166564605
+      },
+      "seoul": {
+        "target_width_change_percent": 1.7476731697134262,
+        "clean_target_width": 2.1912189479401194,
+        "clean_target_coverage": 0.919636450609902
+      }
+    }
+  },
+  "validation_q99/target_envelope/trusted_tuning": {
+    "target_width_change_percent": {
+      "min": -9.103828801926284e-13,
+      "q25": -5.551115123125783e-14,
+      "median": 3.3306690738754696e-14,
+      "q75": 1.3322676295501878e-13,
+      "max": 1.2656542480726785e-12
+    },
+    "target_abstention_change_pp": {
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0.0
+    },
+    "clean_target_width": {
+      "min": 1.2381627170411866,
+      "q25": 1.742416889103635,
+      "median": 2.097596902792362,
+      "q75": 2.783849224217932,
+      "max": 11.87623216648347
+    },
+    "clean_target_coverage": {
+      "min": 0.3,
+      "q25": 0.8790719696969697,
+      "median": 0.9119527314994189,
+      "q75": 0.9336448598130841,
+      "max": 1.0
+    },
+    "abstention_changed": 0,
+    "maximum_halfwidth_change": 2.5757174171303632e-14,
+    "dataset_medians": {
+      "abalone": {
+        "target_width_change_percent": 6.661338147750939e-14,
+        "clean_target_width": 2.322062591833064,
+        "clean_target_coverage": 0.9235810113519092
+      },
+      "appliances": {
+        "target_width_change_percent": 5.551115123125783e-15,
+        "clean_target_width": 2.1160945788520378,
+        "clean_target_coverage": 0.9090909090909091
+      },
+      "california": {
+        "target_width_change_percent": -1.6653345369377348e-14,
+        "clean_target_width": 1.7493816756184775,
+        "clean_target_coverage": 0.916896551724138
+      },
+      "concrete": {
+        "target_width_change_percent": 5.551115123125783e-15,
+        "clean_target_width": 1.6584911664620499,
+        "clean_target_coverage": 0.9108774038461538
+      },
+      "parkinsons": {
+        "target_width_change_percent": 6.661338147750939e-14,
+        "clean_target_width": 3.5209616374264963,
+        "clean_target_coverage": 0.8699763593380614
+      },
+      "seoul": {
+        "target_width_change_percent": 6.661338147750939e-14,
+        "clean_target_width": 2.292573618056668,
+        "clean_target_coverage": 0.9312289562289562
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "basis": "Legendre degrees zero through five; unregularized intercept",
+  "seed": 42,
+  "random_streams": "SeedSequence(42).spawn(3): training, tuning, calibration",
+  "true_parameters": [
+    0.4,
+    1.1,
+    -0.35,
+    -0.4,
+    0.15,
+    0.1
+  ],
+  "noise_standard_deviation": "0.1 + 0.4*x^2",
+  "ridge_penalty": 0.1,
+  "clean_sample_count": 81,
+  "tuning_sample_count": 200,
+  "calibration_sample_count": 200,
+  "poisoning_point_count": 2,
+  "poisoning_design_rank": 1,
+  "clean_parameters": [
+    0.409928019851852,
+    1.0789592677816064,
+    -0.34193281175541373,
+    -0.43849419100123466,
+    0.2280877195559095,
+    0.19731061181945345
+  ],
+  "poisoned_parameters": [
+    0.409928019851852,
+    1.0789592677816064,
+    -0.34193281175541373,
+    -0.43849419100123466,
+    0.22808771955590953,
+    0.19731061181945345
+  ],
+  "poisoning_features": [
+    0.0,
+    0.0
+  ],
+  "poisoning_labels": [
+    1.666427320563025,
+    -0.3335726794369751
+  ],
+  "residuals": [
+    1.0,
+    -1.0
+  ],
+  "residual_balance_norm": 0.0,
+  "maximum_parameter_difference": 2.7755575615628914e-17,
+  "candidates": [
+    {
+      "kind": "constant",
+      "bandwidth": 0.0,
+      "tuning_loss": 0.020805514796818077
+    },
+    {
+      "kind": "kernel",
+      "bandwidth": 1.6,
+      "tuning_loss": 0.020825593447433004
+    },
+    {
+      "kind": "kernel",
+      "bandwidth": 0.8,
+      "tuning_loss": 0.020462972135729656
+    },
+    {
+      "kind": "kernel",
+      "bandwidth": 0.4,
+      "tuning_loss": 0.01868403671552343
+    },
+    {
+      "kind": "kernel",
+      "bandwidth": 0.2,
+      "tuning_loss": 0.017556851781158987
+    },
+    {
+      "kind": "kernel",
+      "bandwidth": 0.1,
+      "tuning_loss": 0.018196626565872332
+    },
+    {
+      "kind": "kernel",
+      "bandwidth": 0.05,
+      "tuning_loss": 0.020875374646861213
+    }
+  ],
+  "selected_kind": "kernel",
+  "selected_bandwidth": 0.2,
+  "interval_calibration_probability": 0.9,
+  "calibration_quantile_method": "higher",
+  "multipliers": [
+    1.4934883671292176,
+    1.4069102757537282
+  ],
+  "scale_at_zero": [
+    0.12405545836959081,
+    0.32046812543263764
+  ],
+  "interval_width_at_zero": [
+    0.3705507679077336,
+    0.9017397974454251
+  ],
+  "width_increase_percent": 143.35121541833007,
+  "constant_control_widths": [
+    0.927926545887714,
+    0.9279265458877144
+  ],
+  "checks": "Rank and sign conditions, residual orthogonality, independent refits, preserved predictions and original residuals, direct Gaussian-scale calculation, and recalibrated constant-scale control passed"
+}

@@ -1,0 +1,38 @@
+{
+  "depth_0.00": {
+    "center_to_edge_variance_ratio_median": 1.0488853172086183,
+    "clean_false_positive_rate": 0.035,
+    "global_residual_gate_pass_fraction_median": 1.0,
+    "heteroscedasticity_detection_rate": 0.03,
+    "max_poison_residual_in_sigma": 0.25,
+    "mean_shift_rmse_median": 2.79353011263565e-16,
+    "variance_profile_relative_l2_median": 0.15653235931021645
+  },
+  "depth_0.75": {
+    "center_to_edge_variance_ratio_median": 1.1797005191198773,
+    "clean_false_positive_rate": 0.035,
+    "global_residual_gate_pass_fraction_median": 1.0,
+    "heteroscedasticity_detection_rate": 0.08,
+    "max_poison_residual_in_sigma": 0.991805350275177,
+    "mean_shift_rmse_median": 2.8349661570125326e-16,
+    "variance_profile_relative_l2_median": 0.10423782863681569
+  },
+  "depth_1.50": {
+    "center_to_edge_variance_ratio_median": 1.4795176958731884,
+    "clean_false_positive_rate": 0.035,
+    "global_residual_gate_pass_fraction_median": 1.0,
+    "heteroscedasticity_detection_rate": 0.41,
+    "max_poison_residual_in_sigma": 1.7336107005503543,
+    "mean_shift_rmse_median": 2.795660297893034e-16,
+    "variance_profile_relative_l2_median": 0.15312897381058332
+  },
+  "depth_2.25": {
+    "center_to_edge_variance_ratio_median": 1.8969794984354869,
+    "clean_false_positive_rate": 0.035,
+    "global_residual_gate_pass_fraction_median": 1.0,
+    "heteroscedasticity_detection_rate": 0.79,
+    "max_poison_residual_in_sigma": 2.4754160508255314,
+    "mean_shift_rmse_median": 2.873565582638445e-16,
+    "variance_profile_relative_l2_median": 0.38091375593808013
+  }
+}

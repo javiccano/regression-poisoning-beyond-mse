@@ -1,0 +1,23 @@
+{
+  "targeted_requests": 720,
+  "targeted_evaluations": 604,
+  "paired_requests": 267,
+  "paired_test_improvements": 215,
+  "paired_test_reduction_quantiles": {
+    "q25": 3.1364360966550873,
+    "median": 14.299993267415168,
+    "q75": 26.867744074323152
+  },
+  "original_ratio_dataset_medians": {
+    "abalone": 1.9211721110000135,
+    "appliances": 2.10748999864557,
+    "california": 3.4858145627464974,
+    "concrete": 1.6093757052797106,
+    "parkinsons": 8.066239118209985,
+    "seoul": 2.8240707128133353
+  },
+  "interval_control_rows": 576,
+  "trusted_control_rows": 288,
+  "trusted_control_decision_changes": 0,
+  "unknown_noise_runs": 600
+}

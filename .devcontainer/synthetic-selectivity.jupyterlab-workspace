@@ -1,0 +1,13 @@
+{
+  "data": {
+    "notebook:examples/synthetic_selectivity.ipynb": {
+      "data": {
+        "path": "examples/synthetic_selectivity.ipynb",
+        "factory": "Notebook"
+      }
+    }
+  },
+  "metadata": {
+    "id": "default"
+  }
+}

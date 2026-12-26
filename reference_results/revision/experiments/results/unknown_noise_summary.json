@@ -1,0 +1,113 @@
+{
+  "checks": {
+    "random_designs": 300,
+    "maximum_posterior_mean_error": 1.176836406102666e-14,
+    "checks": [
+      "posterior mean",
+      "inverse-gamma shape and scale",
+      "parameter covariance",
+      "global contraction and expansion thresholds",
+      "rank-deficient injections",
+      "zero-dimensional residual null spaces",
+      "zero residuals"
+    ]
+  },
+  "groups": {
+    "0.0": {
+      "mean_prediction_change": {
+        "q25": 1.1102230246251565e-15,
+        "median": 1.9984014443252818e-15,
+        "q75": 3.0253577421035516e-15
+      },
+      "noise_variance_change_percent": {
+        "q25": -8.928571428571441,
+        "median": -8.92857142857143,
+        "q75": -8.92857142857142
+      },
+      "target_prediction_width_change_percent": {
+        "q25": -4.893628579781781,
+        "median": -4.85471118237264,
+        "q75": -4.8233965099247325
+      },
+      "target_epistemic_variance_change_percent": {
+        "q25": -29.495962509278705,
+        "median": -28.275693665997082,
+        "q75": -27.214969469876216
+      },
+      "nontarget_prediction_width_change_percent": {
+        "q25": -4.635820391595819,
+        "median": -4.629767839464144,
+        "q75": -4.624995147466627
+      },
+      "nontarget_epistemic_variance_change_percent": {
+        "q25": -14.529983419207802,
+        "median": -13.857684268568676,
+        "q75": -13.17462336613064
+      }
+    },
+    "0.35": {
+      "mean_prediction_change": {
+        "q25": 1.1102230246251565e-15,
+        "median": 1.9984014443252818e-15,
+        "q75": 3.1086244689504383e-15
+      },
+      "noise_variance_change_percent": {
+        "q25": -0.8684448824841706,
+        "median": -0.1182654875270639,
+        "q75": 0.5085328212169726
+      },
+      "target_prediction_width_change_percent": {
+        "q25": -0.7276205580358214,
+        "median": -0.3541907734650185,
+        "q75": -0.03673700812677483
+      },
+      "target_epistemic_variance_change_percent": {
+        "q25": -22.78539401907861,
+        "median": -21.21745448852522,
+        "q75": -19.9580251704076
+      },
+      "nontarget_prediction_width_change_percent": {
+        "q25": -0.4984424147724681,
+        "median": -0.11386603989628208,
+        "q75": 0.1902257753177039
+      },
+      "nontarget_epistemic_variance_change_percent": {
+        "q25": -6.622570929190145,
+        "median": -5.535225867190413,
+        "q75": -4.469626107159689
+      }
+    },
+    "1.05": {
+      "mean_prediction_change": {
+        "q25": 1.1102230246251565e-15,
+        "median": 1.9984014443252818e-15,
+        "q75": 2.914335439641036e-15
+      },
+      "noise_variance_change_percent": {
+        "q25": 63.61256748621399,
+        "median": 70.36418204082823,
+        "q75": 76.00536681952437
+      },
+      "target_prediction_width_change_percent": {
+        "q25": 27.542037477513826,
+        "median": 30.204971206372846,
+        "q75": 32.27737823055726
+      },
+      "target_epistemic_variance_change_percent": {
+        "q25": 28.48546726934233,
+        "median": 33.945759479267764,
+        "q75": 39.59397454095137
+      },
+      "nontarget_prediction_width_change_percent": {
+        "q25": 27.826368791144024,
+        "median": 30.453636818616413,
+        "q75": 32.58266947093158
+      },
+      "nontarget_epistemic_variance_change_percent": {
+        "q25": 54.88680201491369,
+        "median": 61.60792513118164,
+        "q75": 66.43658843218213
+      }
+    }
+  }
+}
